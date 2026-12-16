@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-16T08:01:28.135Z",
+  "updated": "2026-12-16T18:54:45.767Z",
   "pm25": {
-    "north": 4,
-    "south": 5,
-    "east": 8,
-    "west": 5,
-    "central": 4
+    "north": 9,
+    "south": 7,
+    "east": 9,
+    "west": 6,
+    "central": 9
   },
-  "pm25Time": "2026-12-16T16:00:27+08:00",
+  "pm25Time": "2026-12-17T02:45:26+08:00",
   "psi24": {
     "north": 32,
-    "south": 33,
-    "east": 36,
-    "west": 36,
-    "central": 41
+    "south": 34,
+    "east": 34,
+    "west": 31,
+    "central": 35
   },
   "wind": {
-    "dir": 33,
-    "speed": 4.9
+    "dir": 354,
+    "speed": 3
   }
 }
